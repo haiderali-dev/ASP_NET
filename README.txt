@@ -22,4 +22,4 @@ Sample response:
   { "id": 3, "name": "Ahmed" }
 ]
 
-Swagger is enabled in Development mode. Visit /swagger when the app is running.
+Swagger is always enabled. The root URL (/) redirects to /swagger.
